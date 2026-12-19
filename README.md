@@ -2,15 +2,6 @@
 C++ Polynomial Calculator project using Data Structures to perform polynomial operations such as addition, subtraction, multiplication, and evaluation.
 
 
-  body { font-family: "Times New Roman", serif; background: #fff; margin: 20px; }
-  h2 { color: #1f3a66; font-weight: normal; font-size: 26px; margin: 0 0 6px 0; }
-  table { border-collapse: collapse; border: 2px solid #7b2a2e; }
-  th, td { border: 2px solid #7b2a2e; padding: 4px 6px; font-size: 17px; vertical-align: middle; }
-  th { background: #36659b; color: #111; font-weight: normal; text-align: center; }
-  td { background: #ecf7f6; height: 34px; }
-  td.id { background: #fff; text-align: left; width: 26px; }
-  td.date, td.dur { text-align: center; white-space: nowrap; }
-</style>
 </head>
 <body>
 <h2>Tasks distribution:</h2>
