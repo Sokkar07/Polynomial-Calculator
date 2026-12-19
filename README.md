@@ -1,5 +1,61 @@
-# Polynomial-Calculator
-C++ Polynomial Calculator project using Data Structures to perform polynomial operations such as addition, subtraction, multiplication, and evaluation.
+# Polynomial Calculator
+
+A polynomial calculator written in C++ using a **linked-list data structure**, with a graphical interface built using **Qt Widgets**.
+
+## Features
+
+- Addition, subtraction and multiplication of polynomials
+- Polynomial long division (quotient and remainder)
+- Derivative and integration
+- Evaluation of a polynomial at a given value of x
+- Finding roots (including complex roots) using the Durand-Kerner method
+- Factorization based on the roots
+- Solving equations of the form `P1 = P2`
+- Saving a polynomial to a file and loading it back
+- Calculator-style GUI with a keypad, two polynomial displays (P1, P2) and a result panel
+
+## Data Structures
+
+- **Singly linked list**: each node stores a coefficient and an exponent, and the list is kept sorted by exponent (highest first). Equal exponents are combined and zero terms are removed automatically.
+- Dynamic memory allocation with a copy constructor, `operator=` and a destructor to avoid memory leaks.
+- `std::vector` for roots and for exporting terms.
+
+## Technologies
+
+- C++
+- Qt Framework (Qt Widgets)
+- Visual Studio with the Qt VS Tools extension
+- Object-Oriented Programming
+
+## Project Structure
+
+| File | Description |
+|------|-------------|
+| `main.cpp` | Application entry point |
+| `poly_calculator.h` / `poly_calculator.cpp` | `Polynomial` class (linked list, arithmetic, calculus, roots, files) |
+| `QtWidgets_main.h` / `QtWidgets_main.cpp` | Main window (GUI) |
+| `QtWidgets_main.ui` | Qt Designer form |
+| `QtWidgets_main.qrc` | Qt resource file |
+| `QtWidgets_main.vcxproj` / `.vcxproj.filters` | Visual Studio project files |
+
+## How to Run
+
+1. Install Visual Studio and the **Qt VS Tools** extension, plus a Qt version (for example Qt 6 with the MSVC kit).
+2. Clone the repository:
+   ```
+   git clone https://github.com/USERNAME/Polynomial-Calculator.git
+   ```
+3. Open `QtWidgets_main.vcxproj` in Visual Studio.
+4. Select the Qt version in the Qt VS Tools settings if asked.
+5. Build and run the project.
+
+## How to Use
+
+- Type a polynomial using the keypad or the keyboard, for example `3x^2 - 5x + 2`.
+- Click a display (P1, P2 or x) to choose where the keypad types.
+- Use `P1 + P2`, `P1 - P2`, `P1 × P2` and `P1 ÷ P2` for operations on both polynomials.
+- Use `d/dx`, `∫ dx`, `Roots`, `Factor` and `f(x)` on the selected polynomial.
+- Use `Find x (P1 = P2)` to solve the equation formed by the two polynomials.
 
 
 </head>
