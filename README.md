@@ -57,6 +57,48 @@ A polynomial calculator written in C++ using a **linked-list data structure**, w
 - Use `d/dx`, `∫ dx`, `Roots`, `Factor` and `f(x)` on the selected polynomial.
 - Use `Find x (P1 = P2)` to solve the equation formed by the two polynomials.
 
+Use Cases
+Use Case 1: Checking homework answers
+
+Who: A first-year engineering student.
+
+Problem: The student solved a polynomial long division by hand and is not sure the answer is correct. A normal calculator cannot divide polynomials.
+
+Steps:
+
+Type 3x^2 - 5x + 2 in P1 and x - 1 in P2.
+Press P1 ÷ P2.
+
+Result: The calculator shows Quotient = 3x - 2 and Remainder = 0, so the student confirms the answer in seconds.
+
+Use Case 2: Finding roots for an exam question
+
+Who: A science student studying for a calculus exam.
+
+Problem: Finding the roots of x^2 + 4 by hand is confusing because the roots are complex, and there is no easy way to check them.
+
+Steps:
+
+Type x^2 + 4 in P1.
+Press Roots to see the roots.
+Press Factor to see the factored form.
+
+Result: The student sees the complex roots 2i and -2i and the factored form, and understands why the polynomial has no real roots.
+
+Use Case 3: Preparing a model answer
+
+Who: A teaching assistant who prepares solutions for exercise sheets.
+
+Problem: Checking every derivative, integral, and value by hand takes a long time and mistakes can slip into the model answer.
+
+Steps:
+
+Type x^3 + 2x in P1.
+Press d/dx for the derivative, then ∫ dx for the integral.
+Type 2 in the x box and press f(x) to get the value at x = 2.
+
+Result: The assistant gets the derivative 3x^2 + 2, the integral 0.25x^4 + x^2 + C, and the value 12 in a few clicks, and can copy them directly into the solution sheet.
+
 
 </head>
 <body>
